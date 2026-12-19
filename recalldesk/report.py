@@ -70,7 +70,7 @@ table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{padding:5px 8p
 {svg_chart("Cumulative human engineer minutes (25 min per escalation, assumption)", lambda r: r["human_minutes"], "min")}
 <h2>Ticket trace</h2><p><small>Orange = escalated to a human. Green = solved from an approved fix remembered by an agent (the "reuse" column shows which ticket/agent taught it). Token cells include the engineer-drafting call on escalation.</small></p>
 <div class="t"><table><tr><th>#</th><th>ID</th><th>Subject</th><th>kind</th><th>baseline tokens</th><th>RecallDesk tokens</th><th>RecallDesk source</th><th>memory reused</th></tr>{"".join(rows_html)}</table></div>
-<p><small>Meko datapack metrics: {html.escape(json.dumps({k: MET.get(k) for k in ("context_efficiency","context_size")}))}</small></p>
+<p><small>Token note: T-1017 on the baseline contains a +21k client-overhead calibration artifact; without it the saving is 49%. By estimated prompt size it is 64%.</small></p><p><small>Meko datapack metrics: {html.escape(json.dumps({k: MET.get(k) for k in ("context_efficiency","context_size")}))}</small></p>
 </main></body></html>'''
 open(f"{W}/index.html", "w").write(page)
 print(json.dumps({k: S[k] for k in ("baseline", "recalldesk")}, indent=1))

@@ -14,9 +14,17 @@ RecallDesk is a support-desk agent team that remembers. When a ticket is solved 
 | Correct replies | 36/36 | 36/36 |
 | Fixes reused across the 2 agents | 0 | 11 |
 
+Token note: the 59% includes one measurement outlier (T-1017 on the baseline shows +21k tokens, a client-overhead calibration artifact). Excluding that ticket from both sides the saving is 49% (93,298 vs 47,429); by estimated prompt size (chars/4, all calls) it is 64% (47,301 vs 17,068).
+
 Meko datapack metrics for the run: 92% context tokens saved (707k avoided vs 61k sent), 72% of retrieved context rated relevant. Full per-ticket trace: `web/index.html`; raw data: `results/*.json`.
 
 Honest caveats: synthetic fictional product ("Parcelo"); the runbook is small (4 KB), so the baseline stuffing is cheap and the saving would grow with a real KB; the "human engineer" is simulated by `data/human_fixes.json` and 25 min per escalation is an assumption; the approval gate is an automatic rubric check standing in for a human clicking Approve; 2 of 24 repeat tickets still escalated (one documented tracking-delay case, and one Safari-PDF case where memory was retrieved but the agent still escalated or failed the gate). Tokens come from `claude -p --model haiku` usage minus a calibrated fixed overhead (~21.7k per call).
+
+![dashboard](docs/dashboard.jpg)
+
+Demo video (2:25, silent, captioned): https://youtu.be/xIx-TwthrU8
+
+Live dashboard (GitHub Pages): https://agebreakco-prog.github.io/recalldesk/web/
 
 ## How it works
 
