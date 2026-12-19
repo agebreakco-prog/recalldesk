@@ -12,7 +12,8 @@ RecallDesk is a support-desk agent team that remembers. When a ticket is solved 
 | Human escalations | 12 (300 engineer-min) | 6 (150 engineer-min) |
 | Escalations on repeat tickets (24) | 8 | 2 |
 | Correct replies | 36/36 | 36/36 |
-| Fixes reused across the 2 agents | 0 | 11 |
+| Tickets answered from a remembered fix (source = memory) | 0 | 9 (4 of them from the other agent's fix) |
+| Tickets where the other agent's saved fix was retrieved (relevant or not) | 0 | 11 |
 
 Token note: the 59% includes one measurement outlier (T-1017 on the baseline shows +21k tokens, a client-overhead calibration artifact). Excluding that ticket from both sides the saving is 49% (93,298 vs 47,429); by estimated prompt size (chars/4, all calls) it is 64% (47,301 vs 17,068).
 
@@ -22,7 +23,7 @@ Honest caveats: synthetic fictional product ("Parcelo"); the runbook is small (4
 
 ![dashboard](docs/dashboard.jpg)
 
-Demo video (2:25, silent, captioned): https://youtu.be/xIx-TwthrU8
+Demo video (2:25, silent, captioned): https://youtu.be/h_RZLPcQF38
 
 Live dashboard (GitHub Pages): https://agebreakco-prog.github.io/recalldesk/web/
 

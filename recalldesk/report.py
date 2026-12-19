@@ -65,7 +65,7 @@ table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{padding:5px 8p
 <div><b>{b["escalations"]} to {d["escalations"]}</b>human escalations ({b["human_minutes"]} to {d["human_minutes"]} engineer minutes)</div>
 <div><b>{b["repeat"]["escalations"]} to {d["repeat"]["escalations"]}</b>escalations on repeat tickets</div>
 <div><b>{d["correct"]}/{d["tickets"]}</b>correct replies (baseline {b["correct"]}/{b["tickets"]})</div>
-<div><b>{d["cross_agent_reuse"]}</b>fixes reused across the two agents</div></div>
+<div><b>{sum(1 for x in D if x["source"]=="memory")}</b>tickets answered from a remembered fix ({d["cross_agent_reuse"]} tickets retrieved the other agent's fix)</div></div>
 {svg_chart("Cumulative LLM tokens (net of fixed client overhead)", lambda r: r["tokens_in"] + r["tokens_out"], "tokens")}
 {svg_chart("Cumulative human engineer minutes (25 min per escalation, assumption)", lambda r: r["human_minutes"], "min")}
 <h2>Ticket trace</h2><p><small>Orange = escalated to a human. Green = solved from an approved fix remembered by an agent (the "reuse" column shows which ticket/agent taught it). Token cells include the engineer-drafting call on escalation.</small></p>
