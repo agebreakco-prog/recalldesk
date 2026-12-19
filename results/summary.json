@@ -1,0 +1,93 @@
+{
+ "baseline": {
+  "tickets": 36,
+  "tokens_in": 94857,
+  "tokens_out": 22954,
+  "seconds": 446,
+  "escalations": 12,
+  "human_minutes": 300,
+  "correct": 36,
+  "llm_calls": 48,
+  "tokens_total": 117811,
+  "first": {
+   "tickets": 12,
+   "escalations": 4,
+   "tokens_total": 33633,
+   "seconds": 142,
+   "human_minutes": 100,
+   "avg_tokens": 2803
+  },
+  "repeat": {
+   "tickets": 24,
+   "escalations": 8,
+   "tokens_total": 84178,
+   "seconds": 303,
+   "human_minutes": 200,
+   "avg_tokens": 3507
+  },
+  "memory_reuse": 0,
+  "cross_agent_reuse": 0
+ },
+ "recalldesk": {
+  "tickets": 36,
+  "tokens_in": 26068,
+  "tokens_out": 22393,
+  "seconds": 446,
+  "escalations": 6,
+  "human_minutes": 150,
+  "correct": 36,
+  "llm_calls": 42,
+  "tokens_total": 48461,
+  "first": {
+   "tickets": 12,
+   "escalations": 4,
+   "tokens_total": 15666,
+   "seconds": 124,
+   "human_minutes": 100,
+   "avg_tokens": 1306
+  },
+  "repeat": {
+   "tickets": 24,
+   "escalations": 2,
+   "tokens_total": 32795,
+   "seconds": 322,
+   "human_minutes": 50,
+   "avg_tokens": 1366
+  },
+  "memory_reuse": 19,
+  "cross_agent_reuse": 11
+ },
+ "meko_metrics": {
+  "context_efficiency": {
+   "saved_pct": 92,
+   "tokens_saved": 707000,
+   "tokens_sent": 61000
+  },
+  "context_relevance": {
+   "high": 5,
+   "low": 17,
+   "mid": 39,
+   "relevant_pct": 72
+  },
+  "context_size": {
+   "tokens": 29000,
+   "knowledge": {
+    "count": 29,
+    "tokens": 29000
+   },
+   "memories": {
+    "count": 0,
+    "tokens": 0
+   },
+   "conversations": {
+    "count": 0,
+    "tokens": 0
+   }
+  },
+  "datapack_id": "4358b7f8-aac7-4d3e-a9d1-d9b30ed7050c",
+  "datapack_name": "recalldesk-1797670059",
+  "days": 90,
+  "searches": 36,
+  "used_default": false
+ }
+}

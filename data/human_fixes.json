@@ -1,0 +1,23 @@
+{
+ "_comment": "Simulated on-call engineer knowledge, used ONLY (a) when an agent escalates a ticket it cannot solve and (b) in rubric scoring. Never shown to agents unless escalated. Rubric: every group must have at least one keyword present in the agent's reply.",
+ "RC-PDF-SAFARI": {"documented": false,
+  "fix": "Known bug with the in-browser PDF viewer on Safari 18 / macOS 15.2: the inline preview renders blank. Workaround: Settings > Labels > Label delivery > switch 'In-browser preview' to 'Download file' (server-rendered PDF), or open the label in Chrome/Firefox. Engineering ticket ENG-4417 tracks the fix.",
+  "rubric": [["safari", "mac"], ["download file", "server-rendered", "chrome", "firefox", "preview"]]},
+ "RC-ZONE-DST": {"documented": false,
+  "fix": "Recurring pickups were created with a fixed UTC offset, so they drift when daylight saving changes. Fix: Pickups > Recurring > Edit > set the schedule time zone to the warehouse's IANA zone (e.g. Europe/Berlin) instead of 'UTC+1', then Save to re-materialise future pickups. Support can bulk-fix an account: run the 'Rebase recurring pickups' admin action.",
+  "rubric": [["time zone", "timezone", "iana", "utc offset", "dst", "daylight"], ["recurring", "pickups"]]},
+ "RC-SHOPIFY-SCOPE": {"documented": false,
+  "fix": "The Parcelo Shopify app update requested a new OAuth scope (read_fulfillments / write_fulfillments) and the shop owner must approve it, otherwise syncing silently stops while the page still says Connected. Fix: Integrations > Shopify > Reauthorize (shop owner must click 'Update permissions' in Shopify), then 'Resync last 7 days'.",
+  "rubric": [["scope", "permission", "reauthor", "re-authoris", "re-authoriz", "approve"], ["shopify"]]},
+ "RC-ADDR-UNICODE": {"documented": false,
+  "fix": "The carrier API only accepts basic Latin (ASCII/Latin-1 subset) in address lines. Fix: enable Settings > Shipping > 'Transliterate addresses for carriers' (o with stroke -> o, a-ring -> a, sharp s -> ss, umlauts -> ae/oe/ue). Existing failed shipments: open the shipment > Retry after enabling. The customer-facing address keeps the original spelling.",
+  "rubric": [["transliterat", "ascii", "latin"], ["address", "carrier"]]},
+ "RC-LABEL-DPI": {"documented": true, "rubric": [["203"], ["dpi", "resolution"]]},
+ "RC-WEBHOOK-SIG": {"documented": true, "rubric": [["secret"], ["ntp", "clock", "raw"]]},
+ "RC-CSV-BOM": {"documented": true, "rubric": [["bom", "byte-order", "delimiter", "semicolon", "encoding"], ["utf-8", "google sheets", "auto"]]},
+ "RC-2FA-DRIFT": {"documented": true, "rubric": [["clock", "time"], ["sync", "automatic", "time correction"]]},
+ "RC-RATE-429": {"documented": true, "rubric": [["batch"], ["retry-after", "backoff", "10 requests", "limit"]]},
+ "RC-INVOICE-VAT": {"documented": true, "rubric": [["regenerate", "reissue", "re-issue"], ["vat"]]},
+ "RC-SSO-CLAIM": {"documented": true, "rubric": [["email"], ["upn", "claim", "re-link", "relink"]]},
+ "RC-TRACKING-DELAY": {"documented": true, "rubric": [["refresh tracking", "refresh"], ["4 hours", "poll", "sync", "12 hours", "48"]]}
+}

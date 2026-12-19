@@ -1,0 +1,33 @@
+{
+ "context_efficiency": {
+  "saved_pct": 92,
+  "tokens_saved": 707000,
+  "tokens_sent": 61000
+ },
+ "context_relevance": {
+  "high": 5,
+  "low": 17,
+  "mid": 39,
+  "relevant_pct": 72
+ },
+ "context_size": {
+  "tokens": 29000,
+  "knowledge": {
+   "count": 29,
+   "tokens": 29000
+  },
+  "memories": {
+   "count": 0,
+   "tokens": 0
+  },
+  "conversations": {
+   "count": 0,
+   "tokens": 0
+  }
+ },
+ "datapack_id": "4358b7f8-aac7-4d3e-a9d1-d9b30ed7050c",
+ "datapack_name": "recalldesk-1797670059",
+ "days": 90,
+ "searches": 36,
+ "used_default": false
+}

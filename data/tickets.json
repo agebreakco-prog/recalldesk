@@ -1,0 +1,254 @@
+[
+ {
+  "id": "T-1001",
+  "subject": "Shopify sync stopped",
+  "body": "Our Shopify store stopped sending orders to Parcelo after the app update notice. Old orders are there.",
+  "customer": "cust-15",
+  "root_cause": "RC-SHOPIFY-SCOPE"
+ },
+ {
+  "id": "T-1002",
+  "subject": "Downloaded labels are blank",
+  "body": "On my Mac every label PDF I download is a blank white page. On my colleague's Windows PC they're fine.",
+  "customer": "cust-06",
+  "root_cause": "RC-PDF-SAFARI"
+ },
+ {
+  "id": "T-1003",
+  "subject": "Locked out by two-factor",
+  "body": "My authenticator codes stopped working after I came back from a trip. Password is correct.",
+  "customer": "cust-20",
+  "root_cause": "RC-2FA-DRIFT"
+ },
+ {
+  "id": "T-1004",
+  "subject": "HMAC verification error",
+  "body": "We verify Parcelo-Signature with HMAC-SHA256 like the docs say but get a mismatch on every request since this morning's secret change.",
+  "customer": "cust-11",
+  "root_cause": "RC-WEBHOOK-SIG"
+ },
+ {
+  "id": "T-1005",
+  "subject": "Wrong pickup window",
+  "body": "The pickup confirmation email says 16:00-18:00 but we booked 15:00-17:00. Started end of October.",
+  "customer": "cust-02",
+  "root_cause": "RC-ZONE-DST"
+ },
+ {
+  "id": "T-1006",
+  "subject": "Pickup one hour late",
+  "body": "Since the clock change our scheduled carrier pickups show 15:00 instead of 14:00 and the driver came at the wrong time.",
+  "customer": "cust-16",
+  "root_cause": "RC-ZONE-DST"
+ },
+ {
+  "id": "T-1007",
+  "subject": "Import template rejected",
+  "body": "I filled your import template in Excel and saved as CSV UTF-8, now the importer says the first column doesn't exist.",
+  "customer": "cust-07",
+  "root_cause": "RC-CSV-BOM"
+ },
+ {
+  "id": "T-1008",
+  "subject": "Status lag vs carrier",
+  "body": "Tracking events in Parcelo are hours behind the carrier website. Can we speed this up?",
+  "customer": "cust-21",
+  "root_cause": "RC-TRACKING-DELAY"
+ },
+ {
+  "id": "T-1009",
+  "subject": "Bulk label script throttled",
+  "body": "Python script loops over orders and calls POST /v2/shipments; after ~20 calls it returns 429.",
+  "customer": "cust-12",
+  "root_cause": "RC-RATE-429"
+ },
+ {
+  "id": "T-1010",
+  "subject": "API 429 errors",
+  "body": "Our nightly job creating ~2000 labels gets HTTP 429 Too Many Requests after a few seconds.",
+  "customer": "cust-03",
+  "root_cause": "RC-RATE-429"
+ },
+ {
+  "id": "T-1011",
+  "subject": "Pickup time shifted after DST",
+  "body": "All our recurring pickups moved by one hour after daylight saving ended. Didn't change anything.",
+  "customer": "cust-17",
+  "root_cause": "RC-ZONE-DST"
+ },
+ {
+  "id": "T-1012",
+  "subject": "Tracking not updating",
+  "body": "Customer is asking where the parcel is, Parcelo still shows the old status from yesterday morning.",
+  "customer": "cust-08",
+  "root_cause": "RC-TRACKING-DELAY"
+ },
+ {
+  "id": "T-1013",
+  "subject": "Danish address error",
+  "body": "Labels for addresses with ø or å fail: carrier error 'unsupported character'.",
+  "customer": "cust-22",
+  "root_cause": "RC-ADDR-UNICODE"
+ },
+ {
+  "id": "T-1014",
+  "subject": "VAT number missing on invoice",
+  "body": "Our November invoice doesn't show our VAT ID, so our accountant can't book it. We added the VAT ID last week.",
+  "customer": "cust-13",
+  "root_cause": "RC-INVOICE-VAT"
+ },
+ {
+  "id": "T-1015",
+  "subject": "Labels print cut off",
+  "body": "Our new Zebra GK420d prints the shipping label with half the barcode missing. Worked fine on the old laser printer.",
+  "customer": "cust-04",
+  "root_cause": "RC-LABEL-DPI"
+ },
+ {
+  "id": "T-1016",
+  "subject": "Duplicate users after Okta",
+  "body": "After enabling Okta, we see duplicate users like j.doe@corp.onmicrosoft.com next to j.doe@corp.com.",
+  "customer": "cust-18",
+  "root_cause": "RC-SSO-CLAIM"
+ },
+ {
+  "id": "T-1017",
+  "subject": "Shopify orders not syncing",
+  "body": "No new Shopify orders have appeared in Parcelo since Tuesday. The connection page says Connected.",
+  "customer": "cust-09",
+  "root_cause": "RC-SHOPIFY-SCOPE"
+ },
+ {
+  "id": "T-1018",
+  "subject": "All data in one column",
+  "body": "When I upload my order export from Excel (German Windows) the preview shows every row squashed into column A.",
+  "customer": "cust-23",
+  "root_cause": "RC-CSV-BOM"
+ },
+ {
+  "id": "T-1019",
+  "subject": "Tracking stuck",
+  "body": "Shipment PX-88213 shows 'label created' for a day but the carrier site says in transit.",
+  "customer": "cust-14",
+  "root_cause": "RC-TRACKING-DELAY"
+ },
+ {
+  "id": "T-1020",
+  "subject": "Special characters in street",
+  "body": "Any order with umlauts or ß in the street name fails label creation. Other orders are fine.",
+  "customer": "cust-05",
+  "root_cause": "RC-ADDR-UNICODE"
+ },
+ {
+  "id": "T-1021",
+  "subject": "Too many requests during peak",
+  "body": "During Black Friday our integration hits rate limit errors when creating shipments one by one.",
+  "customer": "cust-19",
+  "root_cause": "RC-RATE-429"
+ },
+ {
+  "id": "T-1022",
+  "subject": "Label split over two stickers",
+  "body": "MUNBYN thermal printer: each label is spread over two stickers, the bottom part with the barcode is on the second one.",
+  "customer": "cust-10",
+  "root_cause": "RC-LABEL-DPI"
+ },
+ {
+  "id": "T-1023",
+  "subject": "Carrier rejects address",
+  "body": "Shipments to Straße addresses get rejected by the carrier with 'invalid characters in address line'.",
+  "customer": "cust-01",
+  "root_cause": "RC-ADDR-UNICODE"
+ },
+ {
+  "id": "T-1024",
+  "subject": "CSV import: unknown column",
+  "body": "Importing orders.csv gives: unknown column \"\\ufeffOrder ID\". The header looks right to me.",
+  "customer": "cust-15",
+  "root_cause": "RC-CSV-BOM"
+ },
+ {
+  "id": "T-1025",
+  "subject": "Invoice without reverse charge",
+  "body": "We're a B2B customer in Spain, the invoice charges VAT instead of reverse charge and has no VAT ID on it.",
+  "customer": "cust-06",
+  "root_cause": "RC-INVOICE-VAT"
+ },
+ {
+  "id": "T-1026",
+  "subject": "Barcode tiny in the corner",
+  "body": "Since we moved to a Rollo printer every 4x6 label comes out shrunk into the top left corner. Carriers can't scan it.",
+  "customer": "cust-20",
+  "root_cause": "RC-LABEL-DPI"
+ },
+ {
+  "id": "T-1027",
+  "subject": "SSO login opens empty account",
+  "body": "Since we switched to Entra ID SSO, some users log into a brand new empty Parcelo account instead of our team workspace.",
+  "customer": "cust-11",
+  "root_cause": "RC-SSO-CLAIM"
+ },
+ {
+  "id": "T-1028",
+  "subject": "Authenticator codes rejected",
+  "body": "Codes from my Android authenticator are rejected but my colleague's work. Same account settings.",
+  "customer": "cust-02",
+  "root_cause": "RC-2FA-DRIFT"
+ },
+ {
+  "id": "T-1029",
+  "subject": "Missing orders from Shopify",
+  "body": "Orders from Shopify are missing since the Parcelo app updated itself. Fulfillment status also doesn't sync back.",
+  "customer": "cust-16",
+  "root_cause": "RC-SHOPIFY-SCOPE"
+ },
+ {
+  "id": "T-1030",
+  "subject": "Need corrected invoice with tax ID",
+  "body": "Please reissue invoice INV-20931 with our VAT number, it was added to the account after the invoice was created.",
+  "customer": "cust-07",
+  "root_cause": "RC-INVOICE-VAT"
+ },
+ {
+  "id": "T-1031",
+  "subject": "Mac: label file empty",
+  "body": "Since updating macOS, label PDFs downloaded from Parcelo open empty in Preview.",
+  "customer": "cust-21",
+  "root_cause": "RC-PDF-SAFARI"
+ },
+ {
+  "id": "T-1032",
+  "subject": "Signature check fails on one server only",
+  "body": "Our webhook endpoint runs on 3 servers. One of them rejects every Parcelo event with 'signature mismatch', the other two are fine.",
+  "customer": "cust-12",
+  "root_cause": "RC-WEBHOOK-SIG"
+ },
+ {
+  "id": "T-1033",
+  "subject": "Webhooks failing: invalid signature",
+  "body": "After our dev rotated the webhook secret yesterday all events fail with invalid signature on our side.",
+  "customer": "cust-03",
+  "root_cause": "RC-WEBHOOK-SIG"
+ },
+ {
+  "id": "T-1034",
+  "subject": "Empty PDF in Safari",
+  "body": "Safari 18: clicking Download label opens an empty preview and the saved file has no content.",
+  "customer": "cust-17",
+  "root_cause": "RC-PDF-SAFARI"
+ },
+ {
+  "id": "T-1035",
+  "subject": "2FA code always invalid",
+  "body": "I can't log in, every code from Google Authenticator is 'invalid code'. Tried 10 times.",
+  "customer": "cust-08",
+  "root_cause": "RC-2FA-DRIFT"
+ },
+ {
+  "id": "T-1036",
+  "subject": "Wrong workspace via SSO",
+  "body": "Two of our warehouse staff land in a different workspace when signing in with Microsoft. Others are fine.",
+  "customer": "cust-22",
+  "root_cause": "RC-SSO-CLAIM"
+ }
+]
