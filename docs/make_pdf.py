@@ -10,7 +10,7 @@ slides = [
  ("Results (same model, same tickets)", ["LLM tokens 117,811 -> 48,461 (-59%; -49% without one outlier ticket)", "Human escalations 12 -> 6 (300 -> 150 engineer minutes, 25 min assumed each)", "Escalations on repeat tickets 8 -> 2", "Correct replies 36/36 in both runs; 9 tickets answered from remembered fixes", "Meko metrics: 92% context tokens saved, 72% relevant context"]),
  ("Postgres inside the context (3rd run)", ["Ticket queue + account data in PostgreSQL 18; outcomes written back (system of record)", "Per ticket: Meko context_search (what we know) + account_snapshot() SQL (what is true now)", "Replies citing the customer's own record 2/36 -> 36/36; escalations 6 -> 4, repeat 2 -> 0", "Correct 36/36; 15 answered from memory; tokens 48,461 -> 93,479 (still -21% vs baseline)", "Memories keep pattern + data signal + generic fix, never customer rows"]),
  ("Honest caveats", ["Synthetic fictional product; runbook only 4 KB (real KBs would save more).", "Engineer is simulated; approval gate is a rubric check.", "Single run per mode; the Postgres run also uses a longer prompt.", "Grounding regexes (data/pg/evidence.json) are our own metric.", "Everything is reproducible from the repo."]),
- ("Links", ["Repo: github.com/agebreakco-prog/recalldesk", "Dashboard: agebreakco-prog.github.io/recalldesk/web/", "Video (2:25): youtu.be/h_RZLPcQF38"]),
+ ("Links", ["Repo: github.com/agebreakco-prog/recalldesk", "Dashboard: agebreakco-prog.github.io/recalldesk/web/", "Video (3:03): youtu.be/PsS-wSiGNHc"]),
 ]
 objs = []
 def add(b): objs.append(b); return len(objs)
