@@ -1,0 +1,186 @@
+[
+ {
+  "ticket": "T-1005",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "human",
+  "learned_from": "T-1003",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1005",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "human",
+  "learned_from": "T-1004",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1006",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1005",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1010",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "kb",
+  "learned_from": "T-1009",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1011",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1005",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1012",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1008",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1012",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1001",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1017",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1001",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1019",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1008",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1020",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1013",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1023",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1013",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1024",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "kb",
+  "learned_from": "T-1007",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1024",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "kb",
+  "learned_from": "T-1018",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1025",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1014",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1027",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "kb",
+  "learned_from": "T-1016",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1028",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1003",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1029",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1001",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1030",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1014",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1031",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1002",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1032",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1004",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1033",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "memory",
+  "learned_from": "T-1004",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "kb"
+ },
+ {
+  "ticket": "T-1034",
+  "handled_by": "recalldesk:tier1-b",
+  "source": "memory",
+  "learned_from": "T-1002",
+  "learned_by": "recalldesk:tier1-b",
+  "learned_via": "human"
+ },
+ {
+  "ticket": "T-1035",
+  "handled_by": "recalldesk:tier1-a",
+  "source": "kb",
+  "learned_from": "T-1003",
+  "learned_by": "recalldesk:tier1-a",
+  "learned_via": "kb"
+ }
+]
