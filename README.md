@@ -47,7 +47,7 @@ Why the blend happens in the agent: local Meko keeps its own state in embedded S
 
 ![dashboard](docs/dashboard.jpg)
 
-Demo video (2:25, silent, captioned): https://youtu.be/h_RZLPcQF38
+Demo video (3:03, silent, captioned, includes the Postgres run): https://youtu.be/PsS-wSiGNHc
 
 Live dashboard (GitHub Pages): https://agebreakco-prog.github.io/recalldesk/web/
 
