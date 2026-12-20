@@ -87,6 +87,7 @@ h1{{margin:.2em 0}}.k{{display:grid;grid-template-columns:repeat(auto-fit,minmax
 table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{padding:5px 8px;border-bottom:1px solid var(--mut);text-align:left}}tr.esc td{{background:rgba(251,146,60,.18)}}tr.mem td{{background:rgba(45,212,191,.15)}}
 .t{{overflow-x:auto}}small{{color:var(--mut)}}</style></head><body><main>
 <h1>RecallDesk: never solve it twice</h1>
+<p><a href="https://youtu.be/PsS-wSiGNHc">Demo video (3:03)</a> | <a href="https://github.com/agebreakco-prog/recalldesk">Source on GitHub</a></p>
 <p>36 support tickets for a fictional shipping SaaS (12 root causes, 3 phrasings each, 4 undocumented). Same model (Claude Haiku), same tickets, same order. Baseline = whole runbook in every prompt, no memory. RecallDesk = Meko context engine: runbook chunks + approved fixes from collective memory, shared by two agents.</p>
 <div class="k"><div><b>{pct(b["tokens_total"], d["tokens_total"])}</b>fewer LLM tokens ({b["tokens_total"]:,} to {d["tokens_total"]:,})</div>
 <div><b>{b["escalations"]} to {d["escalations"]}</b>human escalations ({b["human_minutes"]} to {d["human_minutes"]} engineer minutes)</div>
