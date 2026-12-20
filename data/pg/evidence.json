@@ -1,0 +1,123 @@
+{
+ "_comment": "Scoring only, never shown to agents: regexes for the customer-specific record a data-grounded reply should cite.",
+ "T-1023": [
+  "PX-90053",
+  "PX-90054"
+ ],
+ "T-1005": [
+  "PU-3114"
+ ],
+ "T-1028": [
+  "lars@kastanie-home.example",
+  "\\b76\\b"
+ ],
+ "T-1010": [
+  "nightly-labels-3"
+ ],
+ "T-1033": [
+  "hooks-1.fjordline-gear.example"
+ ],
+ "T-1015": [
+  "Dispatch bench 1"
+ ],
+ "T-1020": [
+  "PX-90265",
+  "PX-90266"
+ ],
+ "T-1002": [
+  "Safari 18.1.1\\b",
+  "\\b26\\b (label )?(downloads|labels|times|empty)"
+ ],
+ "T-1025": [
+  "INV-21102",
+  "ESB61007404"
+ ],
+ "T-1007": [
+  "export_1207.csv"
+ ],
+ "T-1030": [
+  "INV-20931",
+  "DE310005439"
+ ],
+ "T-1012": [
+  "PX-88328"
+ ],
+ "T-1035": [
+  "ops@brava-coffee.example",
+  "\\b94\\b"
+ ],
+ "T-1017": [
+  "oakridge-tools.myshopify.com"
+ ],
+ "T-1022": [
+  "Dispatch bench 3"
+ ],
+ "T-1004": [
+  "hooks-1.saltmarsh-soap.example"
+ ],
+ "T-1027": [
+  "saltmarshsoap.onmicrosoft.com"
+ ],
+ "T-1009": [
+  "nightly-labels-12"
+ ],
+ "T-1032": [
+  "hooks-3.hanami-tea.example"
+ ],
+ "T-1014": [
+  "INV-21221",
+  "NL860012883B01"
+ ],
+ "T-1019": [
+  "PX-88213"
+ ],
+ "T-1001": [
+  "copperleaf.myshopify.com"
+ ],
+ "T-1024": [
+  "orders_1215.csv"
+ ],
+ "T-1006": [
+  "PU-3212"
+ ],
+ "T-1029": [
+  "dune-fern.myshopify.com"
+ ],
+ "T-1011": [
+  "PU-3219"
+ ],
+ "T-1034": [
+  "Safari 18.2\\b",
+  "\\b37\\b (label )?(downloads|labels|times|empty)"
+ ],
+ "T-1016": [
+  "kilnstudio.onmicrosoft.com"
+ ],
+ "T-1021": [
+  "bf-sync-19"
+ ],
+ "T-1003": [
+  "ops@polar-pantry.example",
+  "\\b130\\b"
+ ],
+ "T-1026": [
+  "Returns table 1"
+ ],
+ "T-1008": [
+  "PX-88861"
+ ],
+ "T-1031": [
+  "Safari 18.3\\b",
+  "\\b41\\b (label )?(downloads|labels|times|empty)"
+ ],
+ "T-1013": [
+  "PX-91166",
+  "PX-91167"
+ ],
+ "T-1036": [
+  "juniperlabs.onmicrosoft.com"
+ ],
+ "T-1018": [
+  "parcelo_template_1223.csv"
+ ]
+}
