@@ -82,8 +82,8 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 :root{{--bg:#fff;--fg:#1b1f24;--mut:#8a94a0;--c1:#c2410c;--c2:#0f766e;--c3:#4338ca;--card:#f4f6f8}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#12161b;--fg:#e8ecf0;--mut:#6b7684;--c1:#fb923c;--c2:#2dd4bf;--c3:#a5b4fc;--card:#1c232b}}}}
 body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}}main{{max-width:980px;margin:0 auto;padding:24px 16px}}
-h1{{margin:.2em 0}}.k{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}}.k div{{background:var(--card);padding:14px;border-radius:10px}}
-.k b{{display:block;font-size:28px;color:var(--c2)}}svg{{width:100%;height:auto}}figure{{margin:16px 0;background:var(--card);padding:12px;border-radius:10px}}
+h1{{margin:.2em 0}}.k{{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}}.k div{{background:var(--card);padding:14px;border-radius:10px}}
+.k b{{display:block;font-size:24px;color:var(--c2)}}svg{{width:100%;height:auto}}figure{{margin:16px 0;background:var(--card);padding:12px;border-radius:10px}}
 table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{padding:5px 8px;border-bottom:1px solid var(--mut);text-align:left}}tr.esc td{{background:rgba(251,146,60,.18)}}tr.mem td{{background:rgba(45,212,191,.15)}}
 .t{{overflow-x:auto}}small{{color:var(--mut)}}</style></head><body><main>
 <h1>RecallDesk: never solve it twice</h1>
