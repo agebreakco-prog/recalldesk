@@ -77,5 +77,5 @@ python3 recalldesk/report.py            # writes web/index.html + results/summar
 ```
 Python 3 standard library only (Postgres through the `psql` CLI, values passed as psql variables). Meko runs locally (127.0.0.1:7777), no account or key.
 
-## AI assistance
-Built with Claude Code (Claude). The agents inside the demo run on Claude Haiku.
+## AI disclosure
+Created by AI (Claude, by Anthropic, via Claude Code) at Mick Paja's direction. The agents inside the demo run on Claude Haiku.
